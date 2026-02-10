@@ -1,0 +1,78 @@
+Python 编程基础
+
+一、Python 简介
+
+Python 是一种高级、通用、解释型编程语言，由 Guido van Rossum 于 1991 年发布。Python 以其简洁明了的语法和强大的功能而广受欢迎，被广泛应用于 Web 开发、数据科学、人工智能、自动化脚本等领域。
+
+Python 的设计哲学强调代码的可读性和简洁性，其核心理念可以通过 "import this" 命令查看，即著名的 "Python 之禅"。
+
+二、Python 的特点
+
+1. 简洁优雅：Python 的语法清晰简洁，使用缩进来表示代码块，减少了大括号的使用。
+2. 动态类型：变量不需要声明类型，类型在运行时自动确定。
+3. 丰富的标准库：Python 拥有丰富的内置模块和标准库，涵盖文件处理、网络编程、数据库操作等方面。
+4. 跨平台：Python 可以在 Windows、macOS、Linux 等多种操作系统上运行。
+5. 强大的社区：Python 拥有活跃的开发者社区和大量的第三方包（通过 pip 安装）。
+
+三、基本数据类型
+
+Python 中的基本数据类型包括：
+
+- 整数（int）：如 1, 42, -10
+- 浮点数（float）：如 3.14, -0.01, 2.0
+- 字符串（str）：如 "Hello", 'World'
+- 布尔值（bool）：True 或 False
+- 空值（NoneType）：None
+
+四、数据结构
+
+1. 列表（list）：有序可变集合，如 [1, 2, 3, "hello"]
+2. 元组（tuple）：有序不可变集合，如 (1, 2, 3)
+3. 字典（dict）：键值对集合，如 {"name": "Alice", "age": 30}
+4. 集合（set）：无序不重复集合，如 {1, 2, 3}
+
+五、控制流
+
+Python 支持常见的控制流语句：
+
+- if/elif/else 条件判断
+- for 循环（遍历可迭代对象）
+- while 循环
+- break 和 continue 控制循环
+
+六、函数
+
+Python 使用 def 关键字定义函数。函数是 Python 中的一等公民，可以作为参数传递、作为返回值、赋值给变量。
+
+Python 还支持 lambda 匿名函数和装饰器（decorator）等高级特性。
+
+七、面向对象编程
+
+Python 支持面向对象编程（OOP），使用 class 关键字定义类。支持继承、多态和封装等 OOP 特性。Python 还支持多重继承和方法重写。
+
+八、常用库
+
+- NumPy：科学计算
+- Pandas：数据分析和处理
+- Matplotlib：数据可视化
+- Requests：HTTP 请求
+- Flask/Django：Web 框架
+- PyTorch/TensorFlow：深度学习框架
+- Scikit-learn：机器学习
+- OpenAI：大语言模型 API 调用
+
+九、虚拟环境
+
+Python 推荐使用虚拟环境来管理项目依赖：
+- venv：Python 内置的虚拟环境工具
+- conda：Anaconda 提供的包和环境管理工具
+- poetry：现代 Python 依赖管理工具
+
+十、Python 最佳实践
+
+1. 遵循 PEP 8 代码风格规范
+2. 编写有意义的变量名和函数名
+3. 添加适当的注释和文档字符串（docstring）
+4. 使用类型注解提高代码可读性
+5. 编写单元测试确保代码质量
+6. 使用版本控制（如 Git）管理代码
